@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Senthur Acting Driver Service",
+  "description": "Professional and reliable chauffeur service across local regions in Theni, Tamil Nadu with real-time location. Safe drive is our priority.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
